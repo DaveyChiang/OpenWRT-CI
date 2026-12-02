@@ -32,7 +32,7 @@ on:
         required: true
         type: choice
         options:
-          - VIKINGYFY/immortalwrt
+          - LiBwrt/openwrt-6.x
           - immortalwrt/immortalwrt
       BRANCH:
         default: 'v25.12.2'
