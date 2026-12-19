@@ -34,6 +34,7 @@ on:
         options:
           - LiBwrt/openwrt-6.x
           - immortalwrt/immortalwrt
+          - VIKINGYFY/immortalwrt
       BRANCH:
         default: 'v25.12.2'
         required: true
