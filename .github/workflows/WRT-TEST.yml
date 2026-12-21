@@ -36,7 +36,7 @@ on:
           - immortalwrt/immortalwrt
           - VIKINGYFY/immortalwrt
       BRANCH:
-        default: '25.12-nss'
+        default: '25.12.2'
         required: true
         type: string
       PACKAGE:
